@@ -1,0 +1,14 @@
+---
+interface Props {
+  id: string;
+  tone?: 'light' | 'dark';
+}
+
+const { id, tone = 'light' } = Astro.props;
+---
+<div class:list={["waitlist", `waitlist--${tone}`]} id={id}>
+  <div class="field-row">
+    <a class="signup-link" href="https://preview.mailerlite.io/forms/2885758/207728715381081515/share">Join the waitlist →</a>
+  </div>
+  <p class="form-help">Sign up on MailerLite and confirm by email for product updates and launch news. Unsubscribe anytime. <a href="/privacy">Privacy</a></p>
+</div>

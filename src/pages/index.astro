@@ -1,0 +1,83 @@
+---
+import navigationDevice from "../assets/navigation-device.png";
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import WaitlistForm from '../components/WaitlistForm.astro';
+import ConceptScreen from '../components/ConceptScreen.astro';
+---
+<BaseLayout title="Movendo — Where does that gravel road go?" description="A bike computer in development for bikepacking, gravel and mountain bike riders. Join the waitlist and help shape what comes next.">
+  <main id="top">
+    <section class="hero">
+      <Header />
+      <div class="hero-media" role="img" aria-label="A cyclist riding a loaded bike along a forest gravel road"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content shell">
+        <p class="eyebrow">A bike computer in development</p>
+        <h1>Where does that<br /> <em>gravel road go?</em></h1>
+        <p class="hero-copy">Take the turn and find out. We’re building Movendo for long days on gravel, with offline navigation to guide you home when the signal drops.</p>
+        <WaitlistForm id="hero-signup" tone="dark" />
+        <p class="deadline">Help us reach 100 confirmed riders by 15 January 2027.</p>
+      </div>
+      <a class="scroll-cue" href="#experience"><span>Follow the ride</span><i></i></a>
+    </section>
+
+    <section class="manifesto shell" id="experience">
+      <p class="chapter">01 / THE LONG WAY</p>
+      <h2>Built around the ride,<br />not the reception.</h2>
+      <div class="manifesto-grid">
+        <p class="lead">The right turn should still be there when the bars are shaking and the signal has disappeared.</p>
+        <div><p>We’re exploring offline route navigation, durability and long-day battery priorities. The goal is confidence far from familiar roads—not another stream of notifications.</p><p class="claim-note">These are development goals, not final hardware specifications.</p></div>
+      </div>
+    </section>
+
+    <section class="nav-story">
+      <div class="photo-panel rough-trail" role="img" aria-label="A winding dirt trail through dense evergreen trees, photographed by Jackson Blackhurst"><span class="photo-credit">Jackson Blackhurst / Unsplash</span></div>
+      <div class="nav-copy panel-copy">
+        <p class="chapter">02 / ROUGH TRAILS</p>
+        <h2>Stay with the route.</h2>
+        <p>Keep the next move clear, with signposted routes ready when you want to explore beyond the line you loaded.</p>
+        <ul class="feature-list"><li><span>Offline navigation</span><small>Goal: keep downloaded routes available without mobile data.</small></li><li><span>Long-day battery</span><small>A design priority; final endurance is still being validated.</small></li><li><span>Made for rough use</span><small>Durability is a target, with no weather rating claimed yet.</small></li></ul>
+      </div>
+      <div class="device-stage">
+        <div class="device-caption"><span>Turn-by-turn navigation</span><b>Navigation concept · v1</b></div>
+        <img src={navigationDevice.src} width="330" height="456" alt="Movendo bike computer showing a sharp right turn onto Italiaanseweg" loading="lazy" />
+        <ConceptScreen kind="route" label="Route discovery" />
+      </div>
+    </section>
+
+    <section class="climb-section shell">
+      <div class="section-heading"><p class="chapter">03 / FOLLOW THE CLIMB</p><h2>Read the mountain.<br /><em>Ride your rhythm.</em></h2></div>
+      <div class="climb-grid">
+        <ConceptScreen kind="climb" label="Ride data & mountain profile" />
+        <figure class="climb-photo"><img src="/assets/stock/summit.webp" width="1200" height="1800" alt="A cyclist looking out from a rocky mountain pass" loading="lazy" /><figcaption>Dmitrii Vaccinium / Unsplash</figcaption></figure>
+      </div>
+      <p class="section-footnote">A calmer view of pace, distance, time and the shape ahead—without turning the landscape into a dashboard.</p>
+    </section>
+
+    <section class="after-dark">
+      <div class="after-intro shell"><p class="chapter">04 / FIND WHAT YOU NEED</p><h2>Ask along the way.</h2><p>We’re designing Movendo’s AI to work offline. The goal is to help you find water or a place to camp, even when you’re miles from a signal.</p></div>
+      <div class="ask-grid shell"><ConceptScreen kind="ai" label="AI question & answer" /><ConceptScreen kind="stay" label="Accommodation map" /></div>
+      <div class="wide-photo"><img src="/assets/stock/desert.webp" width="2000" height="1333" alt="A bikepacker riding across a sunlit desert track" loading="lazy" /><span>Patrick Hendry / Unsplash</span></div>
+    </section>
+
+    <section class="app-section" id="after">
+      <div class="shell app-grid">
+        <div class="app-copy"><p class="chapter">05 / AFTER THE RIDE</p><h2>The numbers,<br /><em>then the story.</em></h2><p>Review the ride, send it to Strava, then write what the track alone leaves out. Movendo’s companion app is imagined as a place where the writing comes first and the feed feels more like a field journal.</p><div class="mini-features"><span>Ride details</span><span>Strava upload</span><span>Photo stories</span></div></div>
+        <ConceptScreen kind="app" label="Companion app & story feed" />
+      </div>
+    </section>
+
+    <section class="join-section" id="join">
+      <div class="join-photo" role="img" aria-label="A bike beside a tent overlooking the Caucasus"><span>Dmitrii Vaccinium / Unsplash</span></div>
+      <div class="join-content shell">
+        <p class="chapter">06 / JOIN THE FIELD LIST</p>
+        <h2>Help shape the<br />computer you’d carry.</h2>
+        <p class="join-lead">Every confirmed rider joins the conversation before public launch.</p>
+        <div class="benefits"><div><b>01</b><span><strong>Priority ordering</strong> before the public launch.</span></div><div><b>02</b><span><strong>An exclusive launch discount</strong> for confirmed riders.</span></div><div><b>03</b><span><strong>A voice in development</strong> through optional feedback.</span></div><div><b>04</b><span><strong>Prototype testing opportunities</strong> for selected riders.</span></div></div>
+        <WaitlistForm id="footer-signup" tone="light" />
+        <p class="reply-note">After confirming, the welcome email asks one optional question: what frustrates you most about your current bike computer?</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell"><img src="/assets/figma/movendo-lockup-white-transparent.png" width="330" height="69" alt="Movendo" /><p>A bike computer in development for the ride beyond the signal.</p><nav aria-label="Footer"><a href="/privacy/">Privacy</a><a href="mailto:mart@movendo.net">mart@movendo.net</a></nav><small>© 2027 Movendo. </small></div></footer>
+</BaseLayout>

@@ -1,0 +1,30 @@
+---
+interface Props {
+  kind: 'route' | 'climb' | 'ai' | 'stay' | 'app';
+  label: string;
+}
+const { kind, label } = Astro.props;
+---
+<figure class:list={["concept-screen", "placeholder", `concept-screen--${kind}`]}>
+  <figcaption><span>Image placeholder</span>{label}</figcaption>
+</figure>
+<style>
+  .placeholder {
+    width: 100%;
+    min-height: clamp(220px, 26vw, 360px);
+    display: grid;
+    place-items: center;
+    border: 1px dashed #8290a1;
+    background: #f5f6f7;
+    box-shadow: none;
+    transform: none;
+  }
+  .placeholder figcaption {
+    display: grid;
+    gap: 6px;
+    text-align: center;
+    border: 0;
+    font-size: 1rem;
+  }
+  .placeholder figcaption span { font-size: .68rem }
+</style>
