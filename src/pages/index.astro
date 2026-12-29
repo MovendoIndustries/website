@@ -1,4 +1,5 @@
 ---
+import mainMenu from "../assets/main-menu.png";
 import navigationDevice from "../assets/navigation-device.png";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
@@ -39,7 +40,10 @@ import ConceptScreen from '../components/ConceptScreen.astro';
         <ul class="feature-list"><li><span>Offline navigation</span><small>Goal: keep downloaded routes available without mobile data.</small></li><li><span>Long-day battery</span><small>A design priority; final endurance is still being validated.</small></li><li><span>Made for rough use</span><small>We will prioritise durability in our design.</small></li></ul>
       </div>
       <div class="device-stage">
-        <div class="device-caption"><span>Turn-by-turn navigation</span><b>Mockup for Energia 1</b></div>
+        <div class="menu-device">
+          <img src={navigationDevice.src} width="330" height="456" alt="" loading="lazy" />
+          <img class="menu-screen" src={mainMenu.src} width="181" height="266" alt="Movendo bike computer showing Navigation, Settings and Explore Routes" loading="lazy" />
+        </div>
         <img src={navigationDevice.src} width="330" height="456" alt="Movendo bike computer showing a sharp right turn onto Italiaanseweg" loading="lazy" />
         <ConceptScreen kind="route" label="Route discovery" />
       </div>
