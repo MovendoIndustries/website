@@ -22,6 +22,8 @@
 .app-copy .chapter,.p2 {color:var(--navy)}
 .concept-screen figcaption span,.ai-ui small,
 .route-card small,.stay-card span,.metrics span {color:#455670}
+footer nav {align-items:center;flex-wrap:wrap;gap:16px}
+footer nav svg {display:block}
 footer small {color:#d7e7ff}
 .climb-photo img {position:absolute;inset:0;object-position:50% 65%}
 .rough-trail {background-position:50% 62%}
