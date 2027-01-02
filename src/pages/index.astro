@@ -1,67 +1,62 @@
 ---
-import mainMenu from "../assets/main-menu.png";
-import navigationDevice from "../assets/navigation-device.png";
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from '../components/Header.astro';
 import WaitlistForm from '../components/WaitlistForm.astro';
-import ConceptScreen from '../components/ConceptScreen.astro';
 ---
-<BaseLayout title="Movendo — A bike computer for the adventurous rider" description="A bike computer in development for bikepacking, gravel and mountain bike riders. Join the waitlist!">
+<BaseLayout title="Movendo Energia 1 — A bike computer for multi-day rides" description="We’re developing an affordable, sturdy bike computer with distraction-free offline navigation, multi-day recording and a battery life goal of at least 40 hours.">
   <main id="top">
     <section class="hero">
       <Header />
       <div class="hero-media" role="img" aria-label="A cyclist riding a loaded bike along a forest gravel road"></div>
       <div class="hero-shade"></div>
       <div class="hero-content shell">
-        <p class="eyebrow">A bike computer for the adventurous rider</p>
-        <h1>Where does that<br /> <em>gravel road go?</em></h1>
-        <p class="hero-copy">Meet Movendo Energia 1. A bike computer that does things a little differently. It's built for people that care more about the ride than about stats. This way, we can keep the computer cheaper and focus on what matters most: the experience.</p>
+        <h1>Made to<br /> <em>push your boundaries.</em></h1>
+        <p class="hero-copy">We’re building a sturdy, affordable bike computer for gravelers and bikepackers. Our priorities are distraction-free offline navigation, reliable ride recording and at least 40 hours of battery life.</p>
         <WaitlistForm id="hero-signup" tone="dark" />
-        <p class="deadline">Help us reach 100 waitlists by 15 January 2027!</p>
+        <p class="deadline">Help us reach 100 riders on the waitlist by 15 January 2027!</p>
       </div>
       <a class="scroll-cue" href="#experience"><span>Follow the ride</span><i></i></a>
     </section>
 
-    <section class="manifesto shell" id="experience">
-      <p class="chapter">Take the long way home</p>
-      <h2>Track navigation<br />that works offline.</h2>
-      <div class="manifesto-grid">
-        <p class="lead">You should still be able to follow your route when the signal has disappeared.</p>
-        <div><p>We’re exploring offline route navigation (and offline maps for people that would rather not use navigation), durability and long-day battery life.</p><p class="claim-note">These are development goals, not final hardware specifications.</p></div>
-      </div>
-    </section>
-
-    <section class="nav-story">
-      <div class="photo-panel rough-trail" role="img" aria-label="A winding dirt trail through dense evergreen trees, photographed by Jackson Blackhurst"><span class="photo-credit">Jackson Blackhurst / Unsplash</span></div>
-      <div class="nav-copy panel-copy">
-        <p class="chapter">Rough trails</p>
-        <h2>Find a signposted route near you.</h2>
-        <p>There are a ton of signposted routes out there. Think of mountain bike routes or EuroCycle. We make it easy to load the GPX for them.</p>
-        <ul class="feature-list"><li><span>Offline navigation</span><small>Goal: keep downloaded routes available without mobile data.</small></li><li><span>Long-day battery</span><small>A design priority; final endurance is still being validated.</small></li><li><span>Made for rough use</span><small>We will prioritise durability in our design.</small></li></ul>
-      </div>
-      <div class="device-stage">
-        <div class="menu-device">
-          <img src={navigationDevice.src} width="330" height="456" alt="" loading="lazy" />
-          <img class="menu-screen" src={mainMenu.src} width="181" height="266" alt="Movendo bike computer showing Navigation, Settings and Explore Routes" loading="lazy" />
+    <section class="essentials shell" id="experience">
+      <p class="chapter">Navigation without distractions</p>
+      <h2>See where you're headed<br />at a glance.</h2>
+      <div class="priorities">
+        <div>
+          <h3>Clear navigation that works offline</h3>
+          <p>Load offline maps to your bike computer before you go. There'll be great navigation that's easy to follow.</p>
         </div>
-        <img src={navigationDevice.src} width="330" height="456" alt="Movendo bike computer showing a sharp right turn onto Italiaanseweg" loading="lazy" />
-        <ConceptScreen kind="route" label="Route discovery" />
+        <div>
+          <h3>Built for rough roads</h3>
+          <p>We’re designing the Energia 1 to withstand hours of rattling over rough gravel and the occasional downpour on the way to your destination for the day.</p>
+        </div>
+        <div>
+          <h3>No frills, lower cost</h3>
+          <p>We’re keeping the computer simple but beautiful. Leaving out extras helps us keep the price budget-friendly.</p>
+        </div>
       </div>
     </section>
 
-    <section class="after-dark">
-      <div class="after-intro shell"><p class="chapter">Find useful places</p><h2>Say where you'd like to go, and our assistant helps you find it.</h2><p>We’re designing Movendo’s assistant to work offline. The goal is to help you find water or a place to camp, even when you’re kilometers from a signal.</p></div>
-      <div class="ask-grid shell"><ConceptScreen kind="ai" label="AI question & answer" /><ConceptScreen kind="stay" label="Accommodation map" /></div>
-      <div class="wide-photo"><img src="/assets/stock/desert.webp" width="2000" height="1333" alt="A bikepacker riding across a sunlit desert track" loading="lazy" /><span>Patrick Hendry / Unsplash</span></div>
+    <section class="nav-story" id="multi-day">
+      <div class="photo-panel rough-trail" role="img" aria-label="A winding dirt trail through dense evergreen trees, photographed by Jackson Blackhurst"><span class="photo-credit">Jackson Blackhurst / Unsplash</span></div>
+      <div class="panel-copy">
+        <p class="chapter">Multi-day recording</p>
+        <h2>Several days,<br /><em>all in one GPX.</em></h2>
+        <p>We’re designing the Energia 1 so you can pause at your shelter for the night, put it to sleep and pick up where you left off in the morning.</p>
+        <p>At the end of the trip, we want you to be able to export the whole ride as one GPX file, without having to stitch the days together yourself. Obviously you'll also be able to export day-by-day.</p>
+        <div class="battery">
+          <h3>At least 40 hours</h3>
+          <p>That’s our battery life goal on a single charge. That's enough to be out in the wild for 5 days (assuming you ride 8 hours every day)!</p>
+        </div>
+      </div>
     </section>
 
-     <!-- Replace this section with a generic section with some more mockups when more designs are done -->
-
-    <section class="app-section" id="after">
-      <div class="shell app-grid">
-        <div class="app-copy"><p class="chapter">After the ride</p><h2>Tell about your ride,<br /><em>just like in a bike magazine.</em></h2><p>Our app will have some basic statistics and you can send your ride to Strava. You'll have the ability to write about your adventures. Movendo’s companion app is imagined as a place where the writing comes first. You can think of it like a cycling magazine, but in an app and with a lot more authors.</p><div class="mini-features"><span>Ride details</span><span>Strava upload</span><span>Photo stories</span></div></div>
-        <ConceptScreen kind="app" label="Companion app & story feed" />
+    <section class="companion shell" id="after">
+      <div>
+        <p class="chapter">After the ride</p>
+        <h2>Tell the story.</h2>
       </div>
+      <p>In the companion app, we plan to let you review basic ride stats, upload to Strava and share your trip as a long-form article. We’re also considering a magazine every two months featuring the best stories from riders.</p>
     </section>
 
     <section class="join-section" id="join">
@@ -70,7 +65,7 @@ import ConceptScreen from '../components/ConceptScreen.astro';
         <p class="chapter">Join the waitlist</p>
         <h2>Help us build<br />an even better computer.</h2>
         <p class="join-lead">Every confirmed rider helps shape the Energia 1 before public launch.</p>
-        <div class="benefits"><div><b>1</b><span><strong>Priority ordering</strong> before the public launch.</span></div><div><b>2</b><span><strong>An exclusive launch discount</strong> for confirmed waitlists.</span></div><div><b>3</b><span><strong>A voice in development</strong> through optional feedback.</span></div><div><b>4</b><span><strong>Prototype testing opportunities</strong> for selected riders.</span></div></div>
+        <div class="benefits"><div><b>1</b><span><strong>Priority ordering</strong> before the public launch.</span></div><div><b>2</b><span><strong>An exclusive launch discount</strong> for riders on the waitlist.</span></div><div><b>3</b><span><strong>A voice in development</strong> through optional feedback.</span></div><div><b>4</b><span><strong>Prototype testing opportunities</strong> for selected riders.</span></div></div>
         <WaitlistForm id="footer-signup" tone="light" />
         <p class="reply-note">After confirming, the welcome email asks one optional question: what frustrates you most about your current bike computer?</p>
       </div>
