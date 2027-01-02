@@ -31,14 +31,14 @@ for (const viewport of [
     viewportWidth: document.documentElement.clientWidth,
     heading: document.querySelector('h1')?.textContent?.trim(),
     forms: document.querySelectorAll('.signup-link').length,
-    concepts: document.querySelectorAll('.concept-screen figcaption span').length,
+    concepts: document.querySelectorAll('.concept-screen, .device-stage, .menu-device').length,
     favicon: document.querySelector('link[rel=icon]')?.getAttribute('href'),
   }));
 
   assert.equal(dimensions.bodyWidth, dimensions.viewportWidth, `${viewport.name}: horizontal overflow`);
-  assert.ok(dimensions.heading?.includes('Where does that'), `${viewport.name}: hero heading missing`);
+  assert.ok(dimensions.heading?.includes('push your boundaries.'), `${viewport.name}: hero heading missing`);
   assert.equal(dimensions.forms, 2, `${viewport.name}: expected two waitlist links`);
-  assert.equal(dimensions.concepts, 5, `${viewport.name}: expected five labelled concepts`);
+  assert.equal(dimensions.concepts, 0, `${viewport.name}: unexpected product mockups`);
   assert.equal(dimensions.favicon, '/favicon.ico');
   assert.deepEqual(errors, [], `${viewport.name}: console errors`);
 
